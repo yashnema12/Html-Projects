@@ -1,0 +1,30 @@
+#mybox{
+    background-color:red;
+}
+#button{
+    background-color: aqua;
+}
+p{
+    /* TEXT ALIGN TAGS */
+    text-align: center;
+    /* TEXT-DECORATION -> NO UNDERLINE/LINETHROUGH/OVERLINE */
+    text-decoration: underline;
+}
+h1{
+     text-align: center;
+     text-size-adjust:bold;
+     text-decoration: blue wavy underline;
+}
+#h1{
+     font-weight: normal;
+}
+#h2{
+    font-weight: bold;
+}
+#h3{
+    font-weight: lighter;
+}
+#one{
+    /* FONT-FAMILY -> FONT TYPE */
+     font-family: arial;
+}

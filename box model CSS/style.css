@@ -1,0 +1,14 @@
+div{
+    height:200px;
+    width:100px;
+    background-color: aquamarine;
+  /*  border-width: 2px;
+    border-style:solid;
+    border-color: black; */
+    border: 2px solid brown;
+    border-radius: 25px;
+    /* text-align: right; */
+    padding:25px;
+    /* individual padding -> bottom/top/left/right */
+    margin-top:50px;
+}

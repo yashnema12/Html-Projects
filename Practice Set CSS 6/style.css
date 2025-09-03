@@ -1,0 +1,27 @@
+ul{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+    color: red;
+   
+}
+li{
+    list-style-type: none;
+   background-color: aqua;
+}
+.outer{
+    height: 300px;
+    width: 300px;
+    background-color: blueviolet;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 150px;
+    width: 150px;
+    background-color: aqua;
+}

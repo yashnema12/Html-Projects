@@ -1,0 +1,28 @@
+ h1{/*ELEMENT SELECTOR */
+     color:blue;
+}
+p {
+    font-size: 50px;
+    color:blue;
+}
+button{
+    color:aqua;
+    background-color: azure;
+}
+
+/* COLOR SYSTEM */
+ body{
+    background-color: rgb(184, 9, 9);
+} 
+
+/* UNIVERSAL SELECTOR -> it impliment only on data no background*/
+/* *{
+    color:blueviolet;
+} */
+
+#MyWorld{
+    color:yellow;
+}
+.myClass{
+    color:chartreuse;
+}

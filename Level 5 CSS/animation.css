@@ -1,0 +1,25 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 30%;
+   position: absolute;
+   top: 100px;
+   left: 100px;
+   animation-name: identifier;
+   animation-duration: 0.25s;
+   animation-timing-function: ease-in;
+   animation-delay: 0s;
+   animation-iteration-count: infinite;
+}
+@keyframes identifier {
+    from{background-color: red;}
+    to{background-color: blue;}
+}
+div:hover{
+   
+}
+div:active{
+    background-color: orange;
+}

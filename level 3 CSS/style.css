@@ -1,0 +1,17 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+/* body{
+    height: 100px;
+    width: 100px; background-image: url(deadpool_photo.jpeg);
+   
+} */
+#box1{
+    background-image: url(deadpool_photo.jpeg);
+    background-size: cover;
+}

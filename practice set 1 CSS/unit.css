@@ -1,0 +1,10 @@
+#one{
+    /* LINE HEIGHT -> SPACE BTW LINES */
+    /* TEXT-TRANSFORM -> CAPITAL/SMALL/FIRST LETTER CAPITAL/none */
+    font-size: 25px;
+    line-height: 50px;
+    text-transform: uppercase;
+}
+#two{
+    font-size:1px;
+}

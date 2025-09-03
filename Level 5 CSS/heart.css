@@ -1,0 +1,81 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+  }
+  
+  .heart-border {
+    position: relative;
+    width: 200px;
+    height: 180px;
+    background-color: red; /* Outer heart border color */
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-45deg);
+  }
+  
+  .heart-border::before,
+  .heart-border::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 50%;
+  }
+  
+  .heart-border::before {
+    top: -100px;
+    left: 0;
+  }
+  
+  .heart-border::after {
+    top: 0;
+    left: 100px;
+  }
+  
+  .heart-content {
+    position: absolute;
+    width: 180px; /* Inner heart (content area) */
+    height: 160px;
+    background-color: white; /* Inner heart background color */
+    border-radius: 50% 50% 0 0;
+    top: 10px;
+    left: 10px;
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .heart-content::before,
+  .heart-content::after {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background-color: white;
+    border-radius: 50%;
+  }
+  
+  .heart-content::before {
+    top: -90px;
+    left: 0;
+  }
+  
+  .heart-content::after {
+    top: 0;
+    left: 90px;
+  }
+  
+  .heart-content p {
+    transform: rotate(-45deg); /* Rotate the text to normal inside the heart */
+    margin: 0;
+    font-size: 18px;
+    color: red;
+    font-weight: bold;
+  }
+  
